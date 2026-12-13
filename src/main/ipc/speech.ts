@@ -1,3 +1,4 @@
+import { registerBotVoiceHandler } from './bot-voice'
 import {
   ipcMain,
   BrowserWindow,
@@ -80,6 +81,7 @@ export function registerSpeechHandlers(
     return getSpeechModelManager(store).getModelStates()
   })
 
+  registerBotVoiceHandler()
   ipcMain.handle('speech:getOpenAiApiKeyStatus', async () => {
     return {
       configured: await hasOpenAiSpeechApiKey(),

@@ -8383,7 +8383,6 @@
           "d246b2bdb3": "Les clés locales d'exécution sont stockées dans ~/.orca via le stockage chiffré d'Electron quand celui-ci est disponible.",
           "c3380e4ca5": "sk-...",
           "2f797018f0": "Clé API configurée",
-          "07ed3e512e": "L'audio n'est envoyé à OpenAI que lorsqu'un modèle vocal OpenAI est sélectionné.",
           "bce1b6d18a": "Enregistrer la clé",
           "be6c3f2eba": "Effacer la clé",
           "bf1ff9c891": "Transcription OpenAI",

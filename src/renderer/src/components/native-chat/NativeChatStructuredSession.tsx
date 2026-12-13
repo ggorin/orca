@@ -401,6 +401,7 @@ export function NativeChatStructuredSession(props: Omit<NativeChatStructuredView
                     bot.stopControls.stopping ? undefined : submits.queuedMessages.steerHead
                   }
                   structuredTransport={transport}
+                  voiceBot={props.isVisible && props.isFocusedGroup ? chatBot?.name : undefined}
                   notices={notices}
                   recallSource={{ messages: session.messages, withoutImageMarkers: true }}
                 />

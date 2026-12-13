@@ -8584,7 +8584,6 @@
           "d246b2bdb3": "Yerel çalışma zamanı anahtarları, mevcut olduğunda Electron şifreli depolama kullanılarak ~/.orca içinde saklanır.",
           "c3380e4ca5": "sk-...",
           "2f797018f0": "API anahtarı yapılandırıldı",
-          "07ed3e512e": "Ses, yalnızca bir OpenAI konuşma modeli seçildiğinde OpenAI'ye gönderilir.",
           "bce1b6d18a": "Anahtarı Kaydet",
           "be6c3f2eba": "Anahtarı Temizle",
           "bf1ff9c891": "OpenAI Transkripsiyon",

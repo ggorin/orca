@@ -9715,7 +9715,6 @@
           "d246b2bdb3": "Local runtime keys are stored in ~/.orca using Electron encrypted storage when available.",
           "c3380e4ca5": "sk-...",
           "2f797018f0": "API key configured",
-          "07ed3e512e": "Audio is sent to OpenAI only when an OpenAI speech model is selected.",
           "bce1b6d18a": "Save key",
           "be6c3f2eba": "Clear key",
           "bf1ff9c891": "OpenAI transcription",
@@ -21394,7 +21393,9 @@
         "retryChats": "Retry",
         "permissionAppliesNextMessage": "{{saved}} applies to your next message; currently using {{active}}",
         "modelAndEffortValue": "{{model}} · {{effort}}",
-        "modelAndEffort": "Model and effort"
+        "modelAndEffort": "Model and effort",
+        "stopLiveVoice": "End live voice",
+        "startLiveVoice": "Open bot voice call"
       },
       "tool": {
         "exitCode": "exit {{value0}}",
@@ -23500,7 +23501,10 @@
           "correctionWord": "Correction word",
           "correctionWordDescription": "Say it to take back what you just said: “at four, {{word}}, at five”.",
           "correctionWordOff": "None"
-        }
+        },
+        "openAiSpeechDisclosure": "OpenAI receives audio for OpenAI dictation and bot voice calls. Calls also share bot replies for spoken playback.",
+        "botCalls": "Bot voice calls",
+        "botCallsDetail": "Calls use your OpenAI API key for Realtime audio and transcription. API charges apply."
       },
       "repositoryHooks": {
         "availableEnvVars": "Available environment variables"
@@ -24156,6 +24160,26 @@
         "filesStayLine": "Its files stay on {{host}}.",
         "removing": "Removing…"
       }
+    },
+    "botVoice": {
+      "sendFailed": "Could not send this message. Check the chat and try again.",
+      "failed": "Voice call failed. Try again.",
+      "key": "Add your OpenAI key in Voice settings to start a call.",
+      "connecting": "Connecting…",
+      "speaking": "Speaking",
+      "muted": "Muted",
+      "working": "Working · listening",
+      "listening": "Listening",
+      "label": "Bot voice call",
+      "setup": "Voice call",
+      "privacy": "OpenAI Realtime receives microphone audio and bot replies for AI speech. API charges apply. Each spoken turn sends automatically to this chat.",
+      "you": "You",
+      "settings": "Voice settings",
+      "start": "Start call",
+      "unmute": "Unmute",
+      "mute": "Mute",
+      "close": "Close",
+      "end": "End call"
     }
   },
   "dashboardPopout": {

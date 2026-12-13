@@ -8495,7 +8495,6 @@
           "d246b2bdb3": "Schlüssel der lokalen Laufzeitumgebung werden in ~/.orca gespeichert, sofern verfügbar mit der verschlüsselten Speicherung von Electron.",
           "c3380e4ca5": "sk-...",
           "2f797018f0": "API-Schlüssel konfiguriert",
-          "07ed3e512e": "Audiodaten werden nur an OpenAI gesendet, wenn ein OpenAI-Modell zur Spracherkennung ausgewählt ist.",
           "bce1b6d18a": "Schlüssel speichern",
           "be6c3f2eba": "Schlüssel löschen",
           "bf1ff9c891": "OpenAI-Transkription",

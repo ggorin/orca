@@ -8069,7 +8069,6 @@
           "d246b2bdb3": "Las claves del runtime local se almacenan en ~/.orca mediante el almacenamiento cifrado de Electron cuando está disponible.",
           "c3380e4ca5": "sk-...",
           "2f797018f0": "Clave API configurada",
-          "07ed3e512e": "El audio se envía a OpenAI solo cuando se selecciona un modelo de voz de OpenAI.",
           "bce1b6d18a": "Guardar clave",
           "be6c3f2eba": "Borrar clave",
           "bf1ff9c891": "Transcripción OpenAI",

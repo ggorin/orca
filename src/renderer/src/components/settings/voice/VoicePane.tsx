@@ -284,6 +284,22 @@ export function VoicePane({
         onUpdateVoiceSettings={updateVoiceSettings}
       />
 
+      {!voiceSettings.openAiApiKeyConfigured ? (
+        <SettingsGroup
+          title={t('components.settings.voice.botCalls', 'Bot voice calls')}
+          description={t(
+            'components.settings.voice.botCallsDetail',
+            'Calls use your OpenAI API key for Realtime audio and transcription. API charges apply.'
+          )}
+        >
+          <OpenAiTranscriptionSettingsRow
+            configured={false}
+            disabled={openAiKeyPending}
+            onConfigure={() => openOpenAiDialog(null)}
+            onClear={() => void clearOpenAiApiKey()}
+          />
+        </SettingsGroup>
+      ) : null}
       {loadedCatalog ? (
         <VoiceSpeechModelSection
           voiceSettings={voiceSettings}

@@ -15,6 +15,7 @@ import type {
 export type SpeechApi = {
   getCatalog: () => Promise<SpeechModelManifest[]>
   getModelStates: () => Promise<SpeechModelState[]>
+  connectBotVoice: (offer: string) => Promise<string>
   getOpenAiApiKeyStatus: () => Promise<{
     configured: boolean
     protection: SecretAtRestProtection | null

@@ -1,3 +1,4 @@
+import { BotVoiceScope } from '../realtime-voice/NativeChatLiveVoicePanel'
 import { NativeChatTextAttachmentScope } from '../media/text/NativeChatTextAttachments'
 import { forwardRef } from 'react'
 import { NativeChatComposerPane } from './NativeChatComposerPane'
@@ -13,7 +14,9 @@ export const NativeChatComposer = forwardRef<NativeChatComposerHandle, NativeCha
         key={props.paneKey}
         enabled={Boolean(props.structuredTransport)}
       >
-        <NativeChatComposerPane {...props} ref={ref} />
+        <BotVoiceScope composer={props}>
+          <NativeChatComposerPane {...props} ref={ref} />
+        </BotVoiceScope>
       </NativeChatTextAttachmentScope>
     )
   }

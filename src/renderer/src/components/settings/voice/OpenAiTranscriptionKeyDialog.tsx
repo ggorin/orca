@@ -46,8 +46,8 @@ export function OpenAiTranscriptionKeyDialog({
           </DialogTitle>
           <DialogDescription>
             {t(
-              'auto.components.settings.OpenAiTranscriptionKeyDialog.07ed3e512e',
-              'Audio is sent to OpenAI only when an OpenAI speech model is selected.'
+              'components.settings.voice.openAiSpeechDisclosure',
+              'OpenAI receives audio for OpenAI dictation and bot voice calls. Calls also share bot replies for spoken playback.'
             )}
           </DialogDescription>
         </DialogHeader>
